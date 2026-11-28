@@ -8,7 +8,9 @@
 
 **See how evidence changes a Bayesian model, one draw at a time.** Probability Lab connects observations, latent variables, and predictions in an interactive graph. Select a node, inspect its distribution, and follow the same draw through the calculation.
 
-**[Open the lab →](https://essencesentry.github.io/probability-lab-teaching/)** · [Start the partial-pooling lesson](https://essencesentry.github.io/probability-lab-teaching/?lesson=pooling) · [Inspect the models](#inspect-the-models)
+**[Try the partial-pooling lesson](https://essencesentry.github.io/probability-lab-teaching/?lesson=pooling)** · [Open the lab](https://essencesentry.github.io/probability-lab-teaching/) · [Inspect the models](#inspect-the-models)
+
+Two groups have the same mean of 0.60. One has two observations and the other has forty. Compare the estimates and intervals to see how a shared population changes the result for the smaller group.
 
 - **An intuition you can test.** Compare 7 heads in 10 tosses with 70 in 100: the observed proportion stays the same while uncertainty changes.
 - **A concrete reason to pool.** Compare groups with the same observed mean but different sample sizes, then inspect how much each moves toward the population.
